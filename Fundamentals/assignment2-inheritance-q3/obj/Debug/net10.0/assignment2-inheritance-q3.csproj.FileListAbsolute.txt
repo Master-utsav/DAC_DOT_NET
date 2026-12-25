@@ -1,0 +1,17 @@
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.exe
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.deps.json
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.runtimeconfig.json
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.runtimeconfig.dev.json
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.dll
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\bin\Debug\net10.0\assignment2-inheritance-q3.pdb
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.GeneratedMSBuildEditorConfig.editorconfig
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.AssemblyInfoInputs.cache
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.AssemblyInfo.cs
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.csproj.CoreCompileInputs.cache
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.sourcelink.json
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.dll
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\refint\assignment2-inheritance-q3.dll
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.pdb
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignment2-inheritance-q3.genruntimeconfig.cache
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\ref\assignment2-inheritance-q3.dll
+C:\UTSAV\C#\Fundamentals\assignment2-inheritance-q3\obj\Debug\net10.0\assignme.D990C683.Up2Date
